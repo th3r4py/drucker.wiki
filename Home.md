@@ -22,6 +22,7 @@ _________________________________________________
 
 Nadeldrucker versteht man als Matrixdrucker, welche anstelle von ganzen Buchstaben nur Punkte mit Nadeln auf das Papier erzeugen, und sich so optisch zu Buchstaben zusammensetzen. 
 In allgemein bekannter Nutzung mit dem Nadeldrucker ist das Tabellierpapier, auch bekannt als Endlospapier. 
+Nadeldrucker sind besonders heute noch oftmals in vielen Firmen und Arztpraxen vorzufinden, da sie die Möglichkeit besitzen, Durchschläge in einem Arbeitsgang anzufertigen. 
 
 
 Endlospapier einziehn
@@ -59,7 +60,6 @@ ___________________________________________________________
 
 
      welche 2 verschiedene gibt es?
-
 
 
 
