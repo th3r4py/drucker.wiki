@@ -1,6 +1,26 @@
 Welcome to the Drucker wiki!
 
-![](https://www.google.com/url?sa=i&rct=j&q=&esrc=s&source=images&cd=&ved=2ahUKEwi3qITp1orfAhUQJ1AKHWNwDfMQjRx6BAgBEAU&url=https%3A%2F%2Fwww.billiger.de%2Fcategories%2F2073%2F69051-brother-drucker&psig=AOvVaw3_Z9HSoA8d-3Utgq9oiyoC&ust=1544167625897637)
+Die Fragen zum arbeiten:
 
-Hoiway
+
+
+-Der Drucker:
+
+Ein Drucker ist ein Peripheriegerät von einem Computern zur Ausgabe von Daten, also zum materialisieren von Dokumenten, Grafiken, etc. und bringt so die Daten von dem Computer auf ein ein Blatt, Fotopapier, etc. Dieser Vorgang wird als "Druckvorgang" bezeichnet, das Produkt, als "Ausdruck" oder auch "Druckergebnis". 
+
+
+-Wozu braucht man ein Drucker, Scanner?
+-Was ist ein Nadeldrucker und wo wird dieser eingesetzt
+-Was ist ein Laserdrucker?
+-Was ist ein Tintendrucker
+-Wann macht es Sinn einen Tintendrucker bzw einen Laserdrucker einzusetzen?
+-Was kann ich aus dem Druckvolumen eines Laserdruckers folgern?
+-Was ist ein Multifunktionsgerät und welche 2 verschiedene gibt es?
+-Was besagt die Auflösung bei einem Drucker und was bei einem Scanner?
+-Was ist die Besonderheit von LED Druckern?
+
+
+
+
+
 
