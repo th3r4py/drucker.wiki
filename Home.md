@@ -1,6 +1,6 @@
 Welcome to the Drucker wiki!
 
-Die Fragen zum arbeiten:
+
 
 
 
