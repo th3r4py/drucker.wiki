@@ -10,7 +10,7 @@ Ein Drucker ist ein Peripheriegerät von einem Computern zur Ausgabe von Daten, 
 Des weiteren gibt es noch Scanner, früher als eigenes Gerät, inzwischen bei den meisten modernen Druckern mit dabei. Die Funktion des Scanners beruht darauf, durch eine besondere Belichtung eines Dokuments, wie zum Beispiel Bilder, Texte, Zeugnisse etc. zu machen, und ein Abbild von diesem zu an den Computer in Form von Daten zu schicken. Eine weitere Funktion ist das Kopieren, wo das Abbild direkt gedruckt wird. 
 
 Die Auflösung oder auch Resolution (englisch) gehören zu den elementaren Eigenschaften eines Druckbildes von einem Drucker.
-Eine Maßeinheit aus dem Druck welche gibt an, wie viele Punkte der Drucker auf eine Länge von einem Zoll druckt, auch bekannt als "Dpi", also einer Pixeldichte. Dpi steht für "Docs per inch" was man als Punkt pro Zoll verstehen kann.    
+Eine Maßeinheit aus dem Druck welche angibt, wie viele Punkte der Drucker auf eine Länge von einem Zoll druckt, auch bekannt als "Dpi", also einer Pixeldichte. Dpi steht für "Dots per inch" was man als Punkt pro Zoll verstehen kann.    
       
 
 -Was besagt die Auflösung bei einem Drucker und was bei einem Scanner?
