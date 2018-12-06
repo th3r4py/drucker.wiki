@@ -13,13 +13,19 @@ Die Auflösung oder auch Resolution (englisch) gehören zu den elementaren Eigen
 Eine Maßeinheit aus dem Druck welche angibt, wie viele Punkte der Drucker auf eine Länge von einem Zoll druckt, auch bekannt als "Dpi", also einer Pixeldichte. Dpi steht für "Dots per inch" was man als Punkt pro Zoll verstehen kann.    
       
 
--Was besagt die Auflösung bei einem Drucker und was bei einem Scanner?
-
 
 _________________________________________________
+
 -Verschiedene Arten von Druckern:
 
 1. Der Nadeldrucker 
+
+Nadeldrucker versteht man als Matrixdrucker, welche anstelle von ganzen Buchstaben nur Punkte mit Nadeln auf das Papier erzeugen, und sich so optisch zu Buchstaben zusammensetzen. 
+In allgemein bekannter Nutzung mit dem Nadeldrucker ist das Tabellierpapier, auch bekannt als Endlospapier. 
+
+
+Endlospapier einziehn
+
 
    wo wird dieser eingesetzt
 
@@ -53,7 +59,6 @@ ___________________________________________________________
 
 
      welche 2 verschiedene gibt es?
-
 
 
 
