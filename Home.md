@@ -43,15 +43,15 @@ Vorteiele des Tintendruckers findet man vor allem im Bereich der Fotodrucke, da 
 
 
 
-
-
 _________
 
 
-4. Der LED Drucker
+4. Der LED-Drucker
 
-   
-    Was ist die Besonderheit?
+Ganz ähnlich wie der Laserdrucker, ist der LED-Drucker ein Computerdrucker. Wie bei den Laser-Systemen funktioniert der LED-Drucker mit einer Spiegelanordnung mit welcher der Laser von einem Ende einer Zeile zum anderen Ende scant und diesen Vorgang von Zeile zu Zeile wiederholt. Eine Besonderheit beim LED-Drucker ist vorallem seine LED-Zeile, welche gleichzeitig die gesamte Breite der Seite belichten kann. Aufgrund dieser Eigenschaft kann der LED-Drucker schneller drucken als der Laserdrucker.  
+
+
+
 
 
 
