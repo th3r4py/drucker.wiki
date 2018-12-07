@@ -59,6 +59,8 @@ ___________________________________________________________
 
 -Multifunktionsgeräte
 
+Unter "Multifunktionsgeräte versteht man in der Regel eine Kombination aus Drucker, Scanner und Kopierer, welche entweder mit einem Laserdrucker oder einem Tintenstrahldrucker ausgestattet sind. Manche Modelle besitzen zusetzlich noch ein Fax und ein analoges Telefon. 
+
 
      welche 2 verschiedene gibt es?
 
