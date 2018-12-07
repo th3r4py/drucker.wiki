@@ -14,9 +14,10 @@ Eine Maßeinheit aus dem Druck welche angibt, wie viele Punkte der Drucker auf e
       
 
 
-_________________________________________________
+___________________________________________________________________________________________________________________
 
 -Verschiedene Arten von Druckern:
+
 
 1. Der Nadeldrucker 
 
@@ -24,27 +25,27 @@ Nadeldrucker versteht man als Matrixdrucker, welche anstelle von ganzen Buchstab
 In allgemein bekannter Nutzung mit dem Nadeldrucker ist das Tabellierpapier, auch bekannt als Endlospapier. 
 Nadeldrucker sind besonders heute noch oftmals in vielen Firmen und Arztpraxen vorzufinden, da sie die Möglichkeit besitzen, Durchschläge in einem Arbeitsgang anzufertigen. 
 
-
-Endlospapier einziehn
-
-
-   wo wird dieser eingesetzt
-
-
+_________
 
 2. Der Laserdrucker
 
 
-     -Was kann ich aus dem Druckvolumen eines Laserdruckers       folgern?
+Unter dem Namen "Laserdrucker" versteht man einen Drucker der auf Papier und Folien nach dem Elektrofotografieverfahren druckt, wo Belichtung sowie Druck in einem Durchlauf geschehen. Hierbei wird über einen Laserstrahl und einen drehenden Spiegel ein optisches Abbild des Druckes auf die Bildtrommel gebracht. Durch einen dünnen Draht oder spezielle Ladungswalzen weist die Bildtrommel zunächst eine negative Ladung auf. Nach der Belichtung wird die Ladung jedoch an den Stellen aufgehoben, auf denen beim Druck der Toner aufgetragen werden soll. Dadurch, dass der Toner nicht nur Farbpigmente, sondern auch Kunstharz enthält, ist er negativ geladen und bleibt an der Bildtrommel haften. Um den Druck anschließend aufzutragen, läuft das Papier über die Bildtrommel und der Toner wird abgestreift. Danach wird das Tonerpulver mithilfe einer heißen Walze fixiert und überschüssiger Toner nach der Entladung der Trommel aufgefangen. 
 
-     -Wann macht es Sinn einen Laserdrucker einzusetzen?
+Des weiteren ist der Laserdrucker um einiges schneller im Druckvorgang als sein Mitstreiter der "Tintendrucker". 
 
-
+__________
 
 3. Der Tintendrucker
 
+Ein Tintenstrahldrucker erzeugt das Druckbild durch einzelne Tintentropfen, die über den Druckkopf in feinen Punkten auf die Oberfläche des Blattes aufgetragen werden. Hierfür fährt der Schlitten, auf dem sich die Tintenpatronen befinden, über das Blatt und setzt die Druckpunkte an die entsprechenden Stellen.
+Vorteiele des Tintendruckers findet man vor allem im Bereich der Fotodrucke, da diese um einiges Preiswerter sind, als die Farblaserdrucker. 
 
-     -Wann macht es Sinn einen Tintendrucker einzusetzen?
+
+
+
+
+_________
 
 
 4. Der LED Drucker
